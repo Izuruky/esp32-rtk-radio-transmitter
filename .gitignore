@@ -1,0 +1,44 @@
+# Local builds and board settings
+/.pio/
+/.vscode/
+/.idea/
+**/build/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+*.d
+compile_commands.json
+
+# Local configuration, credentials and captures
+.env
+.env.*
+secrets.h
+arduino_secrets.h
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.log
+*.pcap
+*.pcapng
+/captures/
+
+# App packages and hardware exports
+*.apk
+*.aab
+*.zip
+*.7z
+*.gbr
+*.drl
+*.kicad_*
+
+# Editor and OS files
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
